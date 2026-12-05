@@ -90,7 +90,7 @@
         ncurses
         netcat
         nvme-cli
-        nvtopPackages.full
+        nvtop
         openssh
         procps
         python3

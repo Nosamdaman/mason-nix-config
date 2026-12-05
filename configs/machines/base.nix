@@ -141,6 +141,7 @@
         starship
         texinfo
         tig
+        tmux
     ];
 
     # Configure how documentation is generated for the system. In particular, we'll use man-db as our pager and enable

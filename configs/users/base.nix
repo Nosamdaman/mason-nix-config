@@ -138,6 +138,12 @@
             source = ../../resources/fish_title.fish;
             target = "fish/functions/fish_title.fish";
         };
+
+        # tmux configuration
+        tmux = {
+            source = ../../resources/tmux.conf;
+            target = "tmux/tmux.conf";
+        };
     };
 
     # DO NOT TOUCH!

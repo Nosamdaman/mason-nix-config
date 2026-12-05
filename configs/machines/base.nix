@@ -89,11 +89,13 @@
         mkpasswd
         ncurses
         netcat
+        nvme-cli
         nvtopPackages.full
         openssh
         openssl_4_0
         procps
         python3
+        smartmontools
         su
         sudo
         time

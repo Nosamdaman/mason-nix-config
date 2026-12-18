@@ -92,6 +92,7 @@
         nvme-cli
         nvtop
         openssh
+        openssl
         procps
         python3
         smartmontools

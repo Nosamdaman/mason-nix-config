@@ -2,7 +2,7 @@
 { config, pkgs, ... }: {
     # Import our base configurations. This desktop is based off of my Sway template and an auto-generated hardware
     # configuration.
-    imports = [ ../niri.nix ./hardware-configuration.nix ];
+    imports = [ ../plasma.nix ./hardware-configuration.nix ];
 
     # Enable hardware acceleration
     hardware.graphics = {
@@ -17,6 +17,9 @@
     # Use the Systemd-Boot EFI boot loader.
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
+
+    # Ensure that the encrypted portion of the drive is decrypted at boot
+    boot.initrd.luks.devices.cryptroot.device = "/dev/disk/by-uuid/ab915717-dca6-4565-b7c1-4ac9add82c29";
 
     # Set our vanity boot options
     boot.plymouth.enable = true;
@@ -43,12 +46,6 @@
 
     # Enable support for bluetooth
     hardware.bluetooth.enable = true;
-
-    # Install any additional system-wide packages
-    environment.systemPackages = with pkgs; [
-        # BlueTUI provides a nice TUI from which we can manage our bluetooth connections
-        bluetui
-    ];
 
     # This option defines the first version of NixOS you have installed on this particular machine,
     # and is used to maintain compatibility with application data (e.g. databases) created on older NixOS versions.

@@ -96,6 +96,7 @@
         procps
         python3
         smartmontools
+        stress-ng
         su
         sudo
         time

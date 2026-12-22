@@ -14,5 +14,8 @@
 
         # MPV will be our video player
         mpv
+
+        # LibreOffice is useful for light desktop office work
+        libreoffice-qt
     ];
 }

@@ -152,5 +152,8 @@
         # imv and mpv will be our media programs
         imv
         mpv
+
+        # LibreOffice is useful for light desktop office work
+        libreoffice
     ];
 }

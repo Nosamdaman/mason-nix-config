@@ -172,6 +172,9 @@
         # imv and mpv will be our media programs
         imv
         mpv
+
+        # LibreOffice is useful for light desktop office work
+        libreoffice
     ];
 
     # Enable a couple of XDG portals to handle application communication and a few other Wayland features

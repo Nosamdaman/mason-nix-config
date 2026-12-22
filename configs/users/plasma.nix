@@ -31,6 +31,7 @@ in {
                 shell = "fish";
                 font = "FiraCode Nerd Font:size=12:fontfeatures=zero:fontfeatures=ss04";
                 bold-text-in-bright = "no";
+                initial-window-size-chars = "130x40";
             };
             mouse = {
                 hide-when-typing = true;

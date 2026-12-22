@@ -39,9 +39,6 @@
         # GIMP is useful for Photo/Image editing
         gimp-with-plugins
 
-        # LibreOffice is useful for light desktop office work
-        libreoffice
-
         # qBitTorrent is for getting our all our ... erm ... Linux ISOs ....
         qbittorrent
 
